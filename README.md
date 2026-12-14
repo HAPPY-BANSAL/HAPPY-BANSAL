@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F172A,100:1E1B4B&height=230&section=header&text=HITESH%20BANSAL&fontSize=54&fontColor=00D2FF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&descColor=A78BFA&animation=twinkling&font=Outfit" width="100%" alt="Hitesh Bansal Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F172A,100:1E1B4B&height=230&section=header&text=HITESH%20BANSAL&fontSize=54&fontColor=00D2FF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&descColor=A78BFA&animation=twinkling&font=Outfit" width="100%" alt="Hitesh Bansal Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <p>
@@ -20,14 +20,14 @@
 
 <!-- Quick Navigation Bar -->
 <p>
-  <a href="#-featured-enterprise-repositories--architecture-projects"><b>Featured Projects</b></a> &bull;
-  <a href="#-executive-summary--architectural-pillars"><b>Architectural Pillars</b></a> &bull;
+  <a href="#featured-enterprise-repositories--architecture-projects"><b>Featured Projects</b></a> &bull;
+  <a href="#executive-summary--architectural-pillars"><b>Architectural Pillars</b></a> &bull;
   <a href="#1-governance--enterprise-landing-zone-architecture"><b>Landing Zone</b></a> &bull;
   <a href="#2-hub-spoke-networking--zero-trust-perimeter-security"><b>Networking</b></a> &bull;
   <a href="#3-devsecops-cicd-pipeline--policy-as-code"><b>CI/CD &amp; Security</b></a> &bull;
   <a href="#4-cloud-migration-framework--cutover-execution"><b>Migration</b></a> &bull;
   <a href="#5-finops-observability--sre-automation"><b>FinOps &amp; SRE</b></a> &bull;
-  <a href="#-toolchain--live-github-analytics"><b>Tech Stack &amp; Stats</b></a>
+  <a href="#toolchain--live-github-analytics"><b>Tech Stack &amp; Stats</b></a>
 </p>
 
 <!-- Contact & Profile Views Badges -->
@@ -247,7 +247,7 @@ flowchart LR
 <div align="center">
 
 <p>
-  <img src="https://github-profile-trophy.vercel.app/?username=HAPPY-BANSAL&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=HAPPY-BANSAL&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies" />
 </p>
 
 <p>
@@ -260,10 +260,10 @@ flowchart LR
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HAPPY-BANSAL&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=00D2FF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HAPPY-BANSAL&theme=tokyonight" width="100%" alt="GitHub Profile Activity Summary" />
 </p>
 
 <!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:0F172A,100:0A1120&height=120&section=footer&text=Built%20with%20Infrastructure%20as%20Code%20%26%20DevSecOps%20Automation&fontSize=16&fontColor=A78BFA&fontAlignY=70&font=Outfit" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:0F172A,100:0A1120&height=120&section=footer&text=Built%20with%20Infrastructure%20as%20Code%20and%20DevSecOps%20Automation&fontSize=16&fontColor=A78BFA&fontAlignY=70&font=Outfit" width="100%" alt="Footer Banner" />
 
 </div>
